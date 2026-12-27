@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Bella, Espaço de Beleza</title>
+<meta name="claude:search" content="Site modelo para salão de beleza, em tons de rosé, com serviços, galeria e pedido de agendamento pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#inicio" class="logo" data-nome></a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#equipe">Equipe</a><a href="#contato">Contato</a><a href="#agendar" class="btn">Agendar</a></nav>
+</header>
+<main>
+  <section id="inicio" class="hero">
+    <div>
+      <h1>Seu momento de se sentir ainda mais bonita.</h1>
+      <p>Cabelo, unhas, sobrancelhas, maquiagem e estética em um só lugar.</p>
+      <a href="#agendar" class="btn">Agendar pelo WhatsApp</a>
+    </div>
+    <div id="capa" class="espelho" role="img" aria-label="Foto do salão"></div>
+  </section>
+  <section id="servicos"><h2>Nossos serviços</h2><ul id="listaServicos"></ul></section>
+  <section id="galeria" class="bloco"><h2>Galeria</h2><div id="fotos" class="grade"></div></section>
+  <section id="equipe"><h2>Quem cuida de você</h2><p>Um espaço acolhedor, com profissionais que ouvem o que você deseja antes de começar.</p><div id="time" class="trio"></div></section>
+  <section class="bloco"><h2>O que dizem as clientes</h2><p><small>Depoimentos ilustrativos desta demonstração.</small></p><div id="depo" class="trio"></div></section>
+  <section id="agendar">
+    <h2>Peça seu horário</h2>
+    <p>O salão confirma a disponibilidade pelo WhatsApp.</p>
+    <form id="form">
+      <label>Seu nome<input name="nome" required autocomplete="name"></label>
+      <label>Serviço<select name="servico" required></select></label>
+      <label>Data<input type="date" name="data" required></label>
+      <label>Período<select name="periodo"><option>Manhã</option><option>Tarde</option><option>Fim do dia</option></select></label>
+      <button class="btn">Enviar pelo WhatsApp</button>
+    </form>
+  </section>
+  <section id="contato" class="bloco"><h2>Onde estamos</h2><p id="endereco"></p><ul id="horarios"></ul>
+    <p><a id="mapa" target="_blank" rel="noopener">Ver no mapa</a> <a id="insta" target="_blank" rel="noopener">Instagram</a></p></section>
+</main>
+<footer><span data-nome></span>, Espaço de Beleza</footer>
+<a id="zap" class="btn" target="_blank" rel="noopener">WhatsApp</a>
+<dialog id="zoom"><div></div><p></p><button id="btnFechar">Fechar</button></dialog>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
